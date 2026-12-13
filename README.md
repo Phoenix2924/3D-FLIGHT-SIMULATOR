@@ -1,3 +1,7 @@
+
+
+
+
 # ESP8266 3D Flight Simulator
 
 A real-time, wireless 3D flight simulator powered by an **ESP8266**, an **MPU6050** accelerometer, **Python**, and **Three.js**. Tilt the hardware controller in your hand to pitch, roll, and bank an aircraft in your web browser with zero external Python dependencies.
@@ -81,4 +85,9 @@ A real-time, wireless 3D flight simulator powered by an **ESP8266**, an **MPU605
 ├── .gitignore                      # Ignores local cache, build artifacts, and downloaded JS
 └── LICENSE                         # MIT License
 ```
+## DEMO
+
+
+https://github.com/user-attachments/assets/6510f471-732e-4a38-9ca3-7f38944a0568
+
 
